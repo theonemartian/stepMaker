@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Us — Step Makers Dance Academy</title>
+  <meta name="description" content="Ready to start? Message us on WhatsApp, hit us up on Instagram, or fill in the form. Auditions and enrollments are open." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Contact page specific extras */
+    .contact-visual {
+      position: relative;
+      height: 340px;
+      overflow: hidden;
+      margin-top: 64px;
+    }
+
+    .contact-visual img {
+      object-position: center 30%;
+      filter: grayscale(50%) brightness(0.7);
+      transition: filter 0.5s ease;
+    }
+
+    .contact-visual:hover img {
+      filter: grayscale(0%) brightness(0.9);
+    }
+
+    .contact-visual-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(10,10,10,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-visual-text {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 56px);
+      color: var(--white);
+      text-align: center;
+      line-height: 1.1;
+    }
+
+    .contact-visual-text span { color: var(--yellow); }
+
+    .faq-section {
+      padding: 100px 48px;
+      background: var(--charcoal);
+    }
+
+    .faq-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .faq-title {
+      font-family: var(--font-display);
+      font-size: clamp(44px, 7vw, 92px);
+      color: var(--white);
+      line-height: 0.95;
+      margin-bottom: 72px;
+    }
+
+    .faq-title span { color: var(--yellow); }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: #1a1a1a;
+    }
+
+    .faq-item {
+      background: var(--black);
+      padding: 40px 44px;
+      border-left: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+
+    .faq-item:hover {
+      border-left-color: var(--yellow);
+    }
+
+    .faq-q {
+      font-family: var(--font-display);
+      font-size: 22px;
+      color: var(--yellow);
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .faq-a {
+      font-size: 15px;
+      color: var(--light-gray);
+      line-height: 1.75;
+      font-weight: 300;
+    }
+
+    .faq-a strong {
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .faq-section { padding: 72px 24px; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .faq-item { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor"      aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">STEP MAKERS</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links-wrap">
+      <ul class="nav-links">
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Join</a></li>
+      </ul>
+      <a href="https://wa.me/919214816735" class="nav-cta" target="_blank" rel="noopener noreferrer">Join Now</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT SECTION
+         ═══════════════════════════════════════ -->
+    <section class="contact-section">
+      <div class="contact-grid">
+
+        <!-- LEFT — INFO -->
+        <div>
+          <h1 class="contact-big-title reveal reveal-left">
+            LET'S<br /><span>TALK.</span>
+          </h1>
+
+          <div class="contact-info-block reveal d2">
+            <span class="contact-info-label">WhatsApp</span>
+            <a href="https://wa.me/919214816735" class="contact-info-val" target="_blank" rel="noopener noreferrer">
+              +91 92148 16735
+            </a>
+            <p class="contact-info-detail">Message us directly. We respond fast.</p>
+          </div>
+
+          <div class="contact-info-block reveal d3">
+            <span class="contact-info-label">Instagram</span>
+            <a href="https://www.instagram.com/stepmaker_dance_crew/" class="contact-info-val" target="_blank" rel="noopener noreferrer">
+              @stepmaker_dance_crew
+            </a>
+            <p class="contact-info-detail">DMs open. Reels dropping constantly.</p>
+          </div>
+
+          <div class="contact-info-block reveal d4">
+            <span class="contact-info-label">Location</span>
+            <span class="contact-info-val" style="cursor: default;">
+              Bundi, Rajasthan
+            </span>
+            <p class="contact-info-detail">
+              Bundi — 323001, Rajasthan<br />
+              Exact address shared after registration.
+            </p>
+          </div>
+
+          <div class="contact-info-block reveal d5">
+            <span class="contact-info-label">Hours</span>
+            <span class="contact-info-val" style="cursor: default; font-size: clamp(18px, 2.5vw, 28px);">
+              Mon–Fri: 5 PM – 9 PM<br />
+              Sat–Sun: 9 AM – 2 PM
+            </span>
+          </div>
+        </div>
+
+        <!-- RIGHT — FORM -->
+        <div class="reveal reveal-right d2">
+          <h2 class="contact-form-title">SEND IT IN.</h2>
+
+          <form class="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="name">Full Name</label>
+              <input
+                class="form-input"
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="age">Age</label>
+              <input
+                class="form-input"
+                type="number"
+                id="age"
+                name="age"
+                placeholder="Your age"
+                min="5"
+                max="60"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">WhatsApp Number</label>
+              <input
+                class="form-input"
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91 XXXXX XXXXX"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="style">Style Interest</label>
+              <select class="form-select" id="style" name="style" required>
+                <option value="" disabled selected>Pick your style</option>
+                <option value="hiphop">Hip Hop</option>
+                <option value="breaking">Breaking (B-Boy / B-Girl)</option>
+                <option value="locking">Locking & Popping</option>
+                <option value="waacking">Waacking</option>
+                <option value="freestyle">Freestyle</option>
+                <option value="kids">Kids Foundation</option>
+                <option value="advanced">Advanced Crew</option>
+                <option value="battle">Battle Prep</option>
+                <option value="unsure">Not sure yet — advise me</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="experience">Experience Level</label>
+              <select class="form-select" id="experience" name="experience" required>
+                <option value="" disabled selected>Where are you at?</option>
+                <option value="none">Zero — complete beginner</option>
+                <option value="some">Some basics — self-taught</option>
+                <option value="trained">Trained at another studio</option>
+                <option value="competing">Already competing</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Anything else?</label>
+              <textarea
+                class="form-textarea"
+                id="message"
+                name="message"
+                placeholder="Goals, questions, or just say what's on your mind."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">SEND IT</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- VISUAL BAR -->
+      <div class="contact-visual reveal">
+        <img src="Images/CrewInGarage1.png" alt="The Step Makers crew" loading="lazy" />
+        <div class="contact-visual-overlay">
+          <p class="contact-visual-text">
+            THE NEXT<br /><span>STEP MAKER</span><br />IS YOU.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FAQ SECTION
+         ═══════════════════════════════════════ -->
+    <section class="faq-section">
+      <div class="faq-inner">
+        <h2 class="faq-title reveal">
+          BEFORE YOU<br /><span>ASK.</span>
+        </h2>
+
+        <div class="faq-grid">
+
+          <div class="faq-item reveal d1">
+            <p class="faq-q">Do I need prior experience?</p>
+            <p class="faq-a">
+              No. Seriously. We have classes for absolute beginners and for people who've been training for years. What you need is <strong>the willingness to work</strong>. We'll handle the rest.
+            </p>
+          </div>
+
+          <div class="faq-item reveal d2">
+            <p class="faq-q">How do I join?</p>
+            <p class="faq-a">
+              Fill in the form above or message us on WhatsApp. We'll get back to you within 24 hours with the details — fees, schedule, and what to expect on your first day.
+            </p>
+          </div>
+
+          <div class="faq-item reveal d3">
+            <p class="faq-q">What age do you accept?</p>
+            <p class="faq-a">
+              Kids Foundation starts at age 6. Most other styles start at 12–14+. There is no upper age limit. <strong>If you want to learn, you're eligible.</strong>
+            </p>
+          </div>
+
+          <div class="faq-item reveal d4">
+            <p class="faq-q">Can I try before committing?</p>
+            <p class="faq-a">
+              Yes. We offer a trial session. Come in, see how the class runs, feel the vibe. If it's not for you, no hard feelings. If it is — <strong>welcome home.</strong>
+            </p>
+          </div>
+
+          <div class="faq-item reveal d5">
+            <p class="faq-q">What about the Advanced Crew?</p>
+            <p class="faq-a">
+              Advanced Crew is invite-only. You can express interest when you fill in the form. We'll assess based on where you're at and whether the timing is right.
+            </p>
+          </div>
+
+          <div class="faq-item reveal d6">
+            <p class="faq-q">Are there performance opportunities?</p>
+            <p class="faq-a">
+              Regularly. Battle events, showcases, competitions — we keep the crew active and in front of audiences. <strong>Performing is part of the training, not a bonus.</strong>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         FINAL CTA
+         ═══════════════════════════════════════ -->
+    <section class="join-cta">
+      <div class="join-cta-bg">
+        <img src="Images/Entry.png" alt="Dancer" loading="lazy" />
+      </div>
+      <div class="join-cta-overlay" aria-hidden="true"></div>
+      <div class="join-cta-content">
+        <h2 class="join-cta-title reveal" style="font-size: clamp(44px, 7vw, 100px);">
+          STOP WATCHING.<br />START MOVING.
+        </h2>
+        <span class="join-cta-sub reveal d2">One message. That's all it takes.</span>
+        <a href="https://wa.me/919214816735" class="btn btn-yellow reveal d3" style="font-size: 20px; padding: 16px 44px;" target="_blank" rel="noopener noreferrer">
+          MESSAGE US NOW
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">STEP MAKERS</a>
+          <p class="footer-brand-line">Bundi · Est. 2024</p>
+        </div>
+        <div class="footer-nav-cols">
+          <div class="footer-nav-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="classes.html">Classes</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Join Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Styles</h4>
+            <ul>
+              <li><a href="classes.html">Hip Hop</a></li>
+              <li><a href="classes.html">Breaking</a></li>
+              <li><a href="classes.html">Waacking</a></li>
+              <li><a href="classes.html">Freestyle</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+919214816735">+91 92148 16735</a></li>
+              <li><a href="contact.html">Send a Message</a></li>
+              <li><a href="#">Bundi, Rajasthan</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/stepmaker_dance_crew/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><span class="social-icon-wrap">&#x1F4F8;</span></a>
+          <a href="#" class="social-link" aria-label="YouTube"><span class="social-icon-wrap">&#x25B6;</span></a>
+          <a href="https://wa.me/919214816735" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><span class="social-icon-wrap">&#x1F4AC;</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2025 <span class="yellow">Step Makers Dance Academy</span> &nbsp;·&nbsp; Bundi, Rajasthan &nbsp;·&nbsp; Built Different
+        </p>
+        <span class="footer-tagline-right">WE BUILD DANCERS.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classes & Programs — Step Makers Dance Academy</title>
+  <meta name="description" content="Hip Hop, Breaking, Locking & Popping, Waacking, Freestyle, Kids Foundation, Advanced Crew, Battle Prep. Filter by level and find your style." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor"      aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">STEP MAKERS</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links-wrap">
+      <ul class="nav-links">
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Join</a></li>
+      </ul>
+      <a href="https://wa.me/919214816735" class="nav-cta" target="_blank" rel="noopener noreferrer">Join Now</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <span class="page-hero-eyebrow">02 / Programs</span>
+      <h1 class="page-hero-title">
+        CLASSES &<br /><span>PROGRAMS</span>
+      </h1>
+      <p class="page-hero-sub">Eight styles. One standard: excellence. Find your starting point, then exceed it.</p>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar" role="group" aria-label="Filter classes by level">
+      <button class="filter-btn active" data-level="all">All Styles</button>
+      <button class="filter-btn" data-level="beginner">Beginner</button>
+      <button class="filter-btn" data-level="intermediate">Intermediate</button>
+      <button class="filter-btn" data-level="advanced">Advanced</button>
+    </div>
+
+    <!-- CLASSES GRID -->
+    <div class="classes-full-grid">
+
+      <!-- 01 — HIP HOP -->
+      <article class="class-full-card reveal d1" data-level="intermediate">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Hip Hop</h2>
+            <p class="cfc-origin">Origin: Bronx, New York · 1970s</p>
+          </div>
+          <span class="cmc-tag tag-intermediate">Intermediate</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Foundation grooves — bounce, rock, and isolation</li>
+            <li>Old school vs new school vocabulary</li>
+            <li>Cypher mindset and improvisation</li>
+            <li>Choreography structure and musicality</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Mon · Wed · Fri</span>
+            <span style="font-size:12px;color:#666;">6:00 PM – 7:30 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Sunil</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">90 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">14+</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 — BREAKING -->
+      <article class="class-full-card reveal d2" data-level="beginner">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Breaking</h2>
+            <p class="cfc-origin">Origin: South Bronx · 1970s</p>
+          </div>
+          <span class="cmc-tag tag-all">All Levels</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Toprock, footwork, and floor mechanics</li>
+            <li>Power moves — windmills, headspins, flares</li>
+            <li>Freezes and threading</li>
+            <li>Battle strategy and cypher presence</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Tue · Thu · Sat</span>
+            <span style="font-size:12px;color:#666;">5:00 PM – 7:00 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Sunil</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">120 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">12+</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 — LOCKING & POPPING -->
+      <article class="class-full-card reveal d3" data-level="beginner">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Locking &<br />Popping</h2>
+            <p class="cfc-origin">Origin: Los Angeles · 1960s–70s</p>
+          </div>
+          <span class="cmc-tag tag-beginner">Beginner</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Classic Locking moves — the lock, points, wrist rolls</li>
+            <li>Popping technique — hitting, dimestopping, strobing</li>
+            <li>Funk music connection and groove foundations</li>
+            <li>Combining both styles with clarity</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Mon · Wed</span>
+            <span style="font-size:12px;color:#666;">7:30 PM – 9:00 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Priya Singh</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">90 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">14+</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 — WAACKING -->
+      <article class="class-full-card reveal d4" data-level="intermediate">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Waacking</h2>
+            <p class="cfc-origin">Origin: Los Angeles · 1970s underground clubs</p>
+          </div>
+          <span class="cmc-tag tag-intermediate">Intermediate</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Arm technique — the whip, the pose, the pose and pose</li>
+            <li>Disco and soul musicality</li>
+            <li>Runway walks and stage presence</li>
+            <li>Improvisation and self-expression</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Tue · Thu</span>
+            <span style="font-size:12px;color:#666;">6:00 PM – 7:30 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Meera Sharma</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">90 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">15+</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 — FREESTYLE -->
+      <article class="class-full-card reveal d5" data-level="advanced">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Freestyle</h2>
+            <p class="cfc-origin">Origin: Multi-genre · Global</p>
+          </div>
+          <span class="cmc-tag tag-advanced">Advanced</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Movement research and personal vocabulary</li>
+            <li>Responding to live music in real time</li>
+            <li>Layering styles without losing identity</li>
+            <li>Cypher presence — how to enter, hold space, exit</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Sat · Sun</span>
+            <span style="font-size:12px;color:#666;">11:00 AM – 1:00 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Sunil</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">120 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">16+</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06 — KIDS FOUNDATION -->
+      <article class="class-full-card reveal d6" data-level="beginner">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Kids<br />Foundation</h2>
+            <p class="cfc-origin">Ages 6–12 · Multi-style</p>
+          </div>
+          <span class="cmc-tag tag-beginner">Beginner</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Rhythm, coordination, and body awareness</li>
+            <li>Introduction to hip hop and funk grooves</li>
+            <li>Confidence-building through movement</li>
+            <li>Basic choreography for performances</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Sat · Sun</span>
+            <span style="font-size:12px;color:#666;">9:00 AM – 10:30 AM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Raj Kumar</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">90 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Ages</span>
+            <span class="cfc-meta-value">6 – 12</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 07 — ADVANCED CREW -->
+      <article class="class-full-card reveal d7" data-level="advanced">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Advanced<br />Crew</h2>
+            <p class="cfc-origin">Invitation Only · Mixed Styles</p>
+          </div>
+          <span class="cmc-tag tag-advanced">Advanced</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Group synchronization and crew dynamics</li>
+            <li>Concept-driven piece creation</li>
+            <li>Competition choreography and staging</li>
+            <li>Artistic direction and visual storytelling</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Flexible</span>
+            <span style="font-size:12px;color:#666;">Invitation Only</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Sunil</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Format</span>
+            <span class="cfc-meta-value">Crew Sessions</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Entry</span>
+            <span class="cfc-meta-value">Audition</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 08 — BATTLE PREP -->
+      <article class="class-full-card reveal d8" data-level="advanced">
+        <div class="cfc-header">
+          <div>
+            <h2 class="cfc-name">Battle<br />Prep</h2>
+            <p class="cfc-origin">Competition Training · All Styles</p>
+          </div>
+          <span class="cmc-tag tag-advanced">Advanced</span>
+        </div>
+
+        <div class="class-learn">
+          <p class="cfc-learn-label">What You'll Learn</p>
+          <ul class="cfc-learn-list">
+            <li>Battle mindset — reading your opponent, holding your ground</li>
+            <li>Rounds structure and time management</li>
+            <li>Sharpening your signature moves under pressure</li>
+            <li>Judging criteria and what wins battles</li>
+          </ul>
+        </div>
+
+        <div class="cfc-meta">
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Schedule</span>
+            <span class="cfc-meta-value">Fri · Sat</span>
+            <span style="font-size:12px;color:#666;">7:30 PM – 9:00 PM</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Instructor</span>
+            <span class="cfc-meta-value">Sunil</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Duration</span>
+            <span class="cfc-meta-value">90 min</span>
+          </div>
+          <div class="cfc-meta-item">
+            <span class="cfc-meta-label">Min Age</span>
+            <span class="cfc-meta-value">16+</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- CTA STRIP -->
+    <div style="padding: 0 48px 100px; max-width: 1400px; margin: 0 auto;">
+      <div class="cta-strip" style="background: var(--charcoal); padding: 64px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap;">
+        <div>
+          <p style="font-family: var(--font-display); font-size: clamp(28px, 4vw, 48px); color: var(--white); line-height: 1.1;">
+            NOT SURE WHERE<br />TO START?
+          </p>
+          <p style="font-size: 15px; color: var(--mid-gray); margin-top: 12px; font-weight: 300; max-width: 400px; line-height: 1.7;">
+            Message us. We'll point you in the right direction based on where you're at, what you want, and how fast you want to get there.
+          </p>
+        </div>
+        <a href="https://wa.me/919214816735" class="btn btn-yellow" style="flex-shrink: 0;" target="_blank" rel="noopener noreferrer">Talk To Us</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">STEP MAKERS</a>
+          <p class="footer-brand-line">Bundi · Est. 2024</p>
+        </div>
+        <div class="footer-nav-cols">
+          <div class="footer-nav-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="classes.html">Classes</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Join Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Styles</h4>
+            <ul>
+              <li><a href="classes.html">Hip Hop</a></li>
+              <li><a href="classes.html">Breaking</a></li>
+              <li><a href="classes.html">Waacking</a></li>
+              <li><a href="classes.html">Freestyle</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="tel:+919214816735">+91 92148 16735</a></li>
+              <li><a href="contact.html">Send a Message</a></li>
+              <li><a href="#">Bundi, Rajasthan</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/stepmaker_dance_crew/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><span class="social-icon-wrap">&#x1F4F8;</span></a>
+          <a href="#" class="social-link" aria-label="YouTube"><span class="social-icon-wrap">&#x25B6;</span></a>
+          <a href="https://wa.me/919214816735" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><span class="social-icon-wrap">&#x1F4AC;</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2025 <span class="yellow">Step Makers Dance Academy</span> &nbsp;·&nbsp; Bundi, Rajasthan &nbsp;·&nbsp; Built Different
+        </p>
+        <span class="footer-tagline-right">WE BUILD DANCERS.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
